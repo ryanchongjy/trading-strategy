@@ -40,7 +40,3 @@ The resulting strategy was profitable in absolute terms but underperformed a buy
 pip install -r requirements.txt
 jupyter notebook random_forest_trading_strategy.ipynb
 ```
-
-## AI Usage Declaration
-
-Claude (Anthropic) was used to suggest feature engineering ideas, ways to improve prediction accuracy, and to help debug code errors.
